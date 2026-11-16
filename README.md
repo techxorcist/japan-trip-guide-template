@@ -43,12 +43,20 @@ pnpm build
 
 ## Put it on your phone
 
-The data files hold your confirmation numbers, so keep the GitHub repository **private** and the site behind a password.
+The app is hosted on [Vercel](https://vercel.com), which rebuilds and republishes it every time you push to GitHub. The free plan is enough.
 
-1. Push this project to a private GitHub repository.
-2. Import the repository into [Vercel](https://vercel.com).
-3. In the Vercel project settings, add two environment variables: `BASIC_AUTH_USER` and `BASIC_AUTH_PASSWORD`. Until a password is set the site refuses every request. That is deliberate.
-4. Open the site on your phone, sign in, and use "Add to Home Screen".
+The data files hold your confirmation numbers, so two locks keep them private:
+
+- **A private GitHub repository** keeps the source and data files from being read.
+- **A password gate** (`middleware.js`) keeps the published site from being opened. It reads a username and password from two settings you add in Vercel, `BASIC_AUTH_USER` and `BASIC_AUTH_PASSWORD`. Until a password is set the site refuses every request. That is deliberate.
+
+[`docs/deploying.md`](docs/deploying.md) explains how the pieces fit together and what the locks do and do not cover.
+
+For the actual steps, open Claude Code in this folder and say:
+
+> Walk me through deploying this to Vercel.
+
+Claude checks Vercel's current documentation and gives you steps that match what you will see on screen. Once the site is up, open it on your phone, sign in, and use "Add to Home Screen".
 
 Every push to `main` redeploys, and the app shows a refresh banner when new content is available.
 

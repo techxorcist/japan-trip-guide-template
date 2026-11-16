@@ -126,6 +126,19 @@ Use this when the user provides a newer Wanderlog export.
 
 The PDF is the source of truth for logistics (flights, lodging, times). It is not the source of truth for cultural content.
 
+## Workflow 3 — Deployment Walkthrough
+
+Use this when the user asks how to deploy, put the app on their phone, set the password, or fix a deployment. `docs/deploying.md` explains the design; this workflow produces the concrete steps.
+
+1. **Read `docs/deploying.md`, `middleware.js`, and `vercel.json`** so the steps match what the project actually does.
+2. **Look up Vercel's current documentation before giving any dashboard steps.** Menu names and defaults change; do not rely on memory. The relevant pages are under `https://vercel.com/docs`: `git` and `git/vercel-for-github` (connecting a repository), `environment-variables/managing-environment-variables`, `deployment-protection`, and `routing-middleware`.
+3. **Find out where the user is**: is the repository pushed and private (`gh repo view --json visibility`), is it connected to a Vercel project, are the variables set, has a deployment happened since they were set? Ask what you cannot check.
+4. **Give numbered steps for the remaining work only**, in the user's terms. Cover: connecting the repository (the Vercel GitHub App must be granted access to it), confirming the build settings Vercel detects (`pnpm build`, output `dist`), adding `BASIC_AUTH_USER` and `BASIC_AUTH_PASSWORD` for the environments they want reachable, redeploying so the variables take effect, and adding the site to the home screen.
+5. **The user enters the password in Vercel themselves.** Never ask them to paste it into the conversation, and never write it to a file, a commit, or a command.
+6. **Confirm the gate works**: the site must show a sign-in prompt in a private browser window and must reject a wrong password. If the repository is public, say so and stop until it is private.
+
+Common problems: a sign-in prompt that accepts nothing means the password variable is missing for that environment or no deployment has happened since it was added; an old password still working means no redeploy; a repository missing from Vercel's import list means the GitHub App has not been granted access to it.
+
 ---
 
 ## Briefing Threads
