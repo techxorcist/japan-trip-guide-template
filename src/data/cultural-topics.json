@@ -1,0 +1,97 @@
+[
+  {
+    "id": "onsen",
+    "title": "Onsen Etiquette",
+    "content": "Wash thoroughly before entering bath, no swimsuit, small towel for modesty but not in water, hair up, no photos, quiet voices, respect mixed-gender rules where applicable"
+  },
+  {
+    "id": "temple-shrine",
+    "title": "Temple/Shrine Basics",
+    "content": "Bow at torii gate (shrines), purify at water basin (left hand, right hand, mouth, left hand again, rinse ladle), bow-clap-bow at shrine altar, no photography restrictions at most temples unless signed"
+  },
+  {
+    "id": "restaurant",
+    "title": "Restaurant Manners",
+    "content": "Say itadakimasu before eating, gochisousama after, slurping noodles is fine, don't stick chopsticks upright in rice, don't pass food chopstick-to-chopstick, finishing everything shows appreciation"
+  },
+  {
+    "id": "chopsticks",
+    "title": "Chopstick Rules",
+    "content": "Never stick upright in rice (funeral ritual), never pass food directly chopstick-to-chopstick (funeral ritual), rest on chopstick holder or edge of plate, don't wave them around, don't point"
+  },
+  {
+    "id": "tipping",
+    "title": "Tipping",
+    "content": "DO NOT TIP anywhere in Japan - it's insulting, exceptional service is expected standard, good service is thanked verbally only"
+  },
+  {
+    "id": "train",
+    "title": "Train Etiquette",
+    "content": "Stand right on escalators (Tokyo) or left (Osaka), no phone calls on trains, silent mode, no eating (long-distance trains exception), priority seats for elderly/pregnant/disabled"
+  },
+  {
+    "id": "public-behavior",
+    "title": "Public Behavior",
+    "content": "No eating while walking, no loud voices in public, queue orderly, don't blow nose in public (sniffling is preferred), littering is extremely rare - hold trash until you find bin"
+  },
+  {
+    "id": "shoes",
+    "title": "Shoes & Slippers",
+    "content": "Remove shoes: homes, temples, traditional restaurants, ryokans, some museums; wear provided slippers; bathroom slippers stay in bathroom only, never on tatami"
+  },
+  {
+    "id": "tattoos",
+    "title": "Tattoo Considerations",
+    "content": "Many onsen/sento ban tattoos, cover with bandages if small, some places have private baths, rural/outdoor onsens more lenient, ask hotel for tattoo-friendly recommendations"
+  },
+  {
+    "id": "photography",
+    "title": "Photography",
+    "content": "Generally allowed in public, but: no photos inside most temple buildings, ask permission for people, geisha should only be photographed from distance, private property respect"
+  },
+  {
+    "id": "konbini",
+    "title": "Convenience Stores",
+    "content": "Clean bathrooms free to use, ATMs inside (7-11, Lawson, FamilyMart), hot food available, can pay bills, buy tickets, ship luggage, photocopy, print - incredibly useful"
+  },
+  {
+    "id": "trash",
+    "title": "Trash Disposal",
+    "content": "Separate: burnable, plastic, bottles, cans - bins often at convenience stores or train stations, carry trash with you, public bins are rare"
+  },
+  {
+    "id": "cash",
+    "title": "Cash vs Card",
+    "content": "Cash still dominant especially rural areas, carry ¥10,000-20,000, many small shops cash-only, convenience store ATMs accept foreign cards (7-11 reliable)"
+  },
+  {
+    "id": "gifts",
+    "title": "Gift Giving",
+    "content": "Omiyage (regional food gifts) expected if visiting someone's home, present with both hands, received with both hands, not opened in front of giver"
+  },
+  {
+    "id": "business-cards",
+    "title": "Business Cards",
+    "content": "If doing business: present with both hands, receive with both hands, study it briefly before putting away, don't write on it in front of giver"
+  },
+  {
+    "id": "bathing",
+    "title": "Bathing Order",
+    "content": "Wash body completely before entering bath, bath is for soaking not cleaning, sit on stool to wash, rinse all soap before entering, bath water is shared (don't drain)"
+  },
+  {
+    "id": "drinking",
+    "title": "Drinking Culture",
+    "content": "Pour for others not yourself, kampai (cheers) before first drink, receiving a pour means you reciprocate, don't refill your own glass if in group"
+  },
+  {
+    "id": "queuing",
+    "title": "Queue Culture",
+    "content": "Single file lines, no cutting, wait for exiting passengers before boarding trains, stand in designated areas marked on platform"
+  },
+  {
+    "id": "seasonal",
+    "title": "Seasonal Awareness",
+    "content": "March: plum blossoms fading, cherry blossoms budding (late March early April), winter gear still needed Hokkaido, lighter in Tokyo/Kyoto, pack layers"
+  }
+]

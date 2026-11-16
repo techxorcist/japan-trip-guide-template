@@ -1,0 +1,76 @@
+{
+  "app": {
+    "title": "Trip Guide"
+  },
+  "nav": {
+    "today": "Today",
+    "calendar": "Calendar",
+    "reference": "Reference",
+    "checklist": "Checklist"
+  },
+  "header": {
+    "day": "Day {{dayNum}}",
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode"
+  },
+  "dayView": {
+    "noData": "No itinerary data for this date.",
+    "previousDay": "Previous day",
+    "nextDay": "Next day",
+    "discussion": "Discussion",
+    "generalThread": "General thread"
+  },
+  "reference": {
+    "etiquette": "Etiquette",
+    "phrases": "Phrases"
+  },
+  "checklistView": {
+    "title": "Pre-Departure Checklist",
+    "complete": "{{done}}/{{total}} complete"
+  },
+  "briefing": {
+    "behavioral": "Behavioral",
+    "practical": "Practical",
+    "regional": "Regional",
+    "culturalBriefing": "Cultural Briefing",
+    "localsKnow": "Locals Know"
+  },
+  "activities": {
+    "title": "Activities",
+    "map": "Map"
+  },
+  "accommodation": {
+    "confirmation": "Conf# {{number}}",
+    "checkIn": "Check-in: {{time}}"
+  },
+  "notes": {
+    "addNote": "Add a note for this day",
+    "title": "Notes",
+    "placeholder": "Write a note...",
+    "cancel": "Cancel",
+    "save": "Save"
+  },
+  "threads": {
+    "entry": "{{count}} thread entry",
+    "entries": "{{count}} thread entries"
+  },
+  "share": {
+    "shareTitle": "Briefing Thread Context",
+    "copied": "Copied!",
+    "shareWithClaude": "Share with Claude"
+  },
+  "search": {
+    "placeholder": "Search etiquette topics...",
+    "noResults": "No topics match \"{{query}}\""
+  },
+  "guide": {
+    "goodToKnow": "Good to Know"
+  },
+  "update": {
+    "newContent": "New content available",
+    "refresh": "Refresh"
+  },
+  "language": {
+    "label": "Language"
+  }
+}

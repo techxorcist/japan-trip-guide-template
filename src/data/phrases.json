@@ -1,0 +1,296 @@
+{
+  "Greetings & Basics": [
+    {
+      "english": "Good morning",
+      "japanese": "Ohayou gozaimasu",
+      "pronunciation": "oh-HAH-yoh  go-zah-ee-MAH-s(u)"
+    },
+    {
+      "english": "Hello/Good afternoon",
+      "japanese": "Konnichiwa",
+      "pronunciation": "kon-NEE-chee-wah"
+    },
+    {
+      "english": "Good evening",
+      "japanese": "Konbanwa",
+      "pronunciation": "kom-BAN-wah"
+    },
+    {
+      "english": "Good night",
+      "japanese": "Oyasumi nasai",
+      "pronunciation": "oh-yah-S(U)-mee  nah-SAH-ee"
+    },
+    {
+      "english": "Thank you very much",
+      "japanese": "Arigatou gozaimasu",
+      "pronunciation": "ah-ree-GAH-toh  go-zah-ee-MAH-s(u)"
+    },
+    {
+      "english": "Excuse me/Sorry",
+      "japanese": "Sumimasen",
+      "pronunciation": "s(u)-mee-MAH-sen"
+    },
+    {
+      "english": "I'm sorry",
+      "japanese": "Gomen nasai",
+      "pronunciation": "go-MEN  nah-SAH-ee"
+    },
+    {
+      "english": "Yes",
+      "japanese": "Hai",
+      "pronunciation": "HAH-ee"
+    },
+    {
+      "english": "No",
+      "japanese": "Iie",
+      "pronunciation": "EE-eh"
+    },
+    {
+      "english": "Please (when requesting)",
+      "japanese": "Onegaishimasu",
+      "pronunciation": "oh-neh-gah-ee-SHEE-mah-s(u)"
+    },
+    {
+      "english": "Do you speak English?",
+      "japanese": "Eigo o hanasemasu ka?",
+      "pronunciation": "AY-go oh  hah-nah-seh-MAH-s(u)  kah"
+    },
+    {
+      "english": "I don't understand",
+      "japanese": "Wakarimasen",
+      "pronunciation": "wah-kah-ree-MAH-sen"
+    },
+    {
+      "english": "Please go ahead/Here you are",
+      "japanese": "Douzo",
+      "pronunciation": "DOH-zoh"
+    },
+    {
+      "english": "You're welcome",
+      "japanese": "Douitashimashite",
+      "pronunciation": "doh-ee-TAH-shee-mah-sh(i)-teh"
+    },
+    {
+      "english": "Excuse me (entering/leaving)",
+      "japanese": "Shitsurei shimasu",
+      "pronunciation": "sh(i)-ts(u)-RAY  shee-MAH-s(u)"
+    },
+    {
+      "english": "Pardon the intrusion (entering someone's space)",
+      "japanese": "Ojama shimasu",
+      "pronunciation": "oh-JAH-mah  shee-MAH-s(u)"
+    },
+    {
+      "english": "I'm very sorry (formal apology)",
+      "japanese": "Moushiwake gozaimasen",
+      "pronunciation": "moh-sh(i)-WAH-keh  go-zah-ee-MAH-sen"
+    }
+  ],
+  "Restaurant": [
+    {
+      "english": "Welcome (staff will say this)",
+      "japanese": "Irasshaimase",
+      "pronunciation": "ee-RAH-sh(i)-eye-mah-seh"
+    },
+    {
+      "english": "Two people",
+      "japanese": "Futari desu",
+      "pronunciation": "f(u)-TAH-ree  deh-s(u)"
+    },
+    {
+      "english": "What do you recommend?",
+      "japanese": "Osusume wa nan desu ka?",
+      "pronunciation": "oh-s(u)-S(U)-meh  wah  NAN  deh-s(u)  kah"
+    },
+    {
+      "english": "This one, please",
+      "japanese": "Kore o kudasai",
+      "pronunciation": "KOH-reh  oh  k(u)-DAH-sah-ee"
+    },
+    {
+      "english": "Water, please",
+      "japanese": "Mizu o kudasai",
+      "pronunciation": "MEE-z(u)  oh  k(u)-DAH-sah-ee"
+    },
+    {
+      "english": "Delicious",
+      "japanese": "Oishii",
+      "pronunciation": "oh-EE-shee"
+    },
+    {
+      "english": "Check, please",
+      "japanese": "Okaikei onegaishimasu",
+      "pronunciation": "oh-KAH-ee-kay  oh-neh-gah-ee-SHEE-mah-s(u)"
+    },
+    {
+      "english": "Thank you for the meal (said after eating)",
+      "japanese": "Gochisousama deshita",
+      "pronunciation": "go-chee-SOH-sah-mah  deh-sh(i)-tah"
+    },
+    {
+      "english": "Let's eat (said before eating)",
+      "japanese": "Itadakimasu",
+      "pronunciation": "ee-tah-DAH-kee-mah-s(u)"
+    },
+    {
+      "english": "I'm vegetarian",
+      "japanese": "Bejitarian desu",
+      "pronunciation": "beh-jee-TAH-ree-an  deh-s(u)"
+    },
+    {
+      "english": "I have allergies",
+      "japanese": "Arerugii ga arimasu",
+      "pronunciation": "ah-reh-r(u)-GEE  gah  ah-ree-MAH-s(u)"
+    }
+  ],
+  "Shopping": [
+    {
+      "english": "How much is it?",
+      "japanese": "Ikura desu ka?",
+      "pronunciation": "ee-K(U)-rah  deh-s(u)  kah"
+    },
+    {
+      "english": "Expensive",
+      "japanese": "Takai",
+      "pronunciation": "tah-KAH-ee"
+    },
+    {
+      "english": "Cheap",
+      "japanese": "Yasui",
+      "pronunciation": "yah-S(U)-ee"
+    },
+    {
+      "english": "Please show me this",
+      "japanese": "Kore o misete kudasai",
+      "pronunciation": "KOH-reh  oh  mee-SEH-teh  k(u)-DAH-sah-ee"
+    },
+    {
+      "english": "Do you have a smaller/bigger one?",
+      "japanese": "Motto chiisai/ookii no wa arimasu ka?",
+      "pronunciation": "MOT-toh  chee-SAH-ee / OH-kee  no  wah  ah-ree-MAH-s(u)  kah"
+    },
+    {
+      "english": "I'll buy it",
+      "japanese": "Kaimasu",
+      "pronunciation": "kah-ee-MAH-s(u)"
+    },
+    {
+      "english": "Just looking",
+      "japanese": "Mite iru dake desu",
+      "pronunciation": "mee-TEH  ee-r(u)  DAH-keh  deh-s(u)"
+    },
+    {
+      "english": "I don't need a bag",
+      "japanese": "Fukuro wa irimasen",
+      "pronunciation": "f(u)-K(U)-roh  wah  ee-ree-MAH-sen"
+    },
+    {
+      "english": "Can I use a credit card?",
+      "japanese": "Kurejitto kaado wa tsukaemasu ka?",
+      "pronunciation": "k(u)-reh-JIT-toh  KAH-doh  wah  ts(u)-kah-eh-MAH-s(u)  kah"
+    }
+  ],
+  "Hotel": [
+    {
+      "english": "I have a reservation",
+      "japanese": "Yoyaku shite imasu",
+      "pronunciation": "yoh-YAH-k(u)  sh(i)-teh  ee-MAH-s(u)"
+    },
+    {
+      "english": "Check-in, please",
+      "japanese": "Chekku-in onegaishimasu",
+      "pronunciation": "CHEK-k(u)-in  oh-neh-gah-ee-SHEE-mah-s(u)"
+    },
+    {
+      "english": "Room key, please",
+      "japanese": "Heya no kagi o kudasai",
+      "pronunciation": "HEH-yah  no  KAH-gee  oh  k(u)-DAH-sah-ee"
+    },
+    {
+      "english": "What's the Wi-Fi password?",
+      "japanese": "Wi-Fi no pasuwādo wa nan desu ka?",
+      "pronunciation": "WY-fy  no  pah-s(u)-WAH-doh  wah  NAN  deh-s(u)  kah"
+    },
+    {
+      "english": "Towels, please",
+      "japanese": "Taoru o kudasai",
+      "pronunciation": "tah-OH-r(u)  oh  k(u)-DAH-sah-ee"
+    }
+  ],
+  "Getting Around": [
+    {
+      "english": "Where is this place?",
+      "japanese": "Koko wa doko desu ka?",
+      "pronunciation": "KOH-ko  wah  DOH-ko  deh-s(u)  kah"
+    },
+    {
+      "english": "Where is ___?",
+      "japanese": "___ wa doko desu ka?",
+      "pronunciation": "___  wah  DOH-ko  deh-s(u)  kah"
+    },
+    {
+      "english": "Station",
+      "japanese": "Eki",
+      "pronunciation": "EH-kee"
+    },
+    {
+      "english": "Toilet/Restroom",
+      "japanese": "Toire",
+      "pronunciation": "TOY-reh"
+    },
+    {
+      "english": "I'm lost",
+      "japanese": "Michi ni mayoimashita",
+      "pronunciation": "mee-CHEE  nee  mah-yoh-ee-MAH-sh(i)-tah"
+    },
+    {
+      "english": "Straight ahead",
+      "japanese": "Massugu",
+      "pronunciation": "MAH-s(u)-g(u)"
+    },
+    {
+      "english": "Right",
+      "japanese": "Migi",
+      "pronunciation": "MEE-gee"
+    },
+    {
+      "english": "Left",
+      "japanese": "Hidari",
+      "pronunciation": "hee-DAH-ree"
+    }
+  ],
+  "Emergencies & Help": [
+    {
+      "english": "Help!",
+      "japanese": "Tasukete!",
+      "pronunciation": "tah-s(u)-KEH-teh"
+    },
+    {
+      "english": "I'm sick",
+      "japanese": "Byouki desu",
+      "pronunciation": "BYOH-kee  deh-s(u)"
+    },
+    {
+      "english": "Please call a doctor",
+      "japanese": "Isha o yonde kudasai",
+      "pronunciation": "EE-shah  oh  YON-deh  k(u)-DAH-sah-ee"
+    },
+    {
+      "english": "Police",
+      "japanese": "Keisatsu",
+      "pronunciation": "kay-SAH-ts(u)"
+    }
+  ],
+  "Photography": [
+    {
+      "english": "May I take a photo?",
+      "japanese": "Shashin o totte mo ii desu ka?",
+      "pronunciation": "shah-SHIN  oh  TOT-teh  mo  EE  deh-s(u)  kah"
+    },
+    {
+      "english": "Please take a photo (of me)",
+      "japanese": "Shashin o totte kudasai",
+      "pronunciation": "shah-SHIN  oh  TOT-teh  k(u)-DAH-sah-ee"
+    }
+  ]
+}

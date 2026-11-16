@@ -1,0 +1,63 @@
+[
+  {
+    "date": "2027-04-05",
+    "dayOfWeek": "Monday",
+    "region": "Travel",
+    "accommodation": "sample-hotel-asakusa",
+    "activities": [
+      {
+        "name": "Arrive Tokyo Haneda (SAMPLE flight)",
+        "time": "3:10 PM",
+        "mapsQuery": "Haneda Airport Terminal 3",
+        "notes": "Sample data. Replace by importing your Wanderlog export"
+      },
+      {
+        "name": "Check in and evening walk around Asakusa",
+        "mapsQuery": "Asakusa, Taito City, Tokyo"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-06",
+    "dayOfWeek": "Tuesday",
+    "region": "Tokyo - East Side",
+    "accommodation": "sample-hotel-asakusa",
+    "activities": [
+      {
+        "name": "Senso-ji",
+        "time": "8:00 AM",
+        "mapsQuery": "Senso-ji, Asakusa, Tokyo",
+        "notes": "Go early, before the Nakamise shops open"
+      },
+      {
+        "name": "Ueno Park",
+        "mapsQuery": "Ueno Park, Tokyo"
+      },
+      {
+        "name": "Tokyo National Museum",
+        "mapsQuery": "Tokyo National Museum, Ueno"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-07",
+    "dayOfWeek": "Wednesday",
+    "region": "Tokyo - West Side",
+    "accommodation": null,
+    "activities": [
+      {
+        "name": "Meiji Jingu",
+        "mapsQuery": "Meiji Jingu, Shibuya, Tokyo"
+      },
+      {
+        "name": "Shibuya Crossing",
+        "mapsQuery": "Shibuya Scramble Crossing, Tokyo"
+      },
+      {
+        "name": "Depart Tokyo Haneda (SAMPLE flight)",
+        "time": "9:30 PM",
+        "mapsQuery": "Haneda Airport Terminal 3"
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "name": "Sample Japan Trip",
+  "shortName": "Trip Guide",
+  "description": "Cultural guide and itinerary for a sample 3-day Tokyo trip",
+  "timezone": "Asia/Tokyo",
+  "regionColors": [
+    {
+      "match": "Travel",
+      "color": "slate"
+    },
+    {
+      "match": "Tokyo",
+      "color": "red"
+    },
+    {
+      "match": "Kyoto",
+      "color": "amber"
+    },
+    {
+      "match": "Osaka",
+      "color": "violet"
+    },
+    {
+      "match": "Hokkaido",
+      "color": "sky"
+    }
+  ]
+}

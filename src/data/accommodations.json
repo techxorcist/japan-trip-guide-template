@@ -1,0 +1,14 @@
+[
+  {
+    "id": "sample-hotel-asakusa",
+    "name": "Sample Hotel Asakusa",
+    "address": "Asakusa, Taito City, Tokyo, Japan",
+    "checkIn": "2027-04-05",
+    "checkOut": "2027-04-07",
+    "confirmation": "SAMPLE-0000",
+    "cost": null,
+    "checkInTime": "3:00 PM",
+    "checkOutTime": "11:00 AM",
+    "notes": "Sample data. Not a real booking"
+  }
+]

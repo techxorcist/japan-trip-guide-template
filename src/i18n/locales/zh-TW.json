@@ -1,0 +1,76 @@
+{
+  "app": {
+    "title": "旅遊指南"
+  },
+  "nav": {
+    "today": "今天",
+    "calendar": "行事曆",
+    "reference": "參考",
+    "checklist": "待辦清單"
+  },
+  "header": {
+    "day": "第 {{dayNum}} 天",
+    "switchToLight": "切換至淺色模式",
+    "switchToDark": "切換至深色模式"
+  },
+  "dayView": {
+    "noData": "此日期無行程資料。",
+    "previousDay": "前一天",
+    "nextDay": "後一天",
+    "discussion": "討論",
+    "generalThread": "一般討論串"
+  },
+  "reference": {
+    "etiquette": "禮儀",
+    "phrases": "常用語"
+  },
+  "checklistView": {
+    "title": "出發前檢查清單",
+    "complete": "{{done}}/{{total}} 已完成"
+  },
+  "briefing": {
+    "behavioral": "行為禮儀",
+    "practical": "實用資訊",
+    "regional": "地區資訊",
+    "culturalBriefing": "文化簡報",
+    "localsKnow": "在地知識"
+  },
+  "activities": {
+    "title": "活動",
+    "map": "地圖"
+  },
+  "accommodation": {
+    "confirmation": "訂單編號 {{number}}",
+    "checkIn": "入住時間：{{time}}"
+  },
+  "notes": {
+    "addNote": "為這天新增備註",
+    "title": "備註",
+    "placeholder": "寫下備註...",
+    "cancel": "取消",
+    "save": "儲存"
+  },
+  "threads": {
+    "entry": "{{count}} 則討論串",
+    "entries": "{{count}} 則討論串"
+  },
+  "share": {
+    "shareTitle": "簡報討論串內容",
+    "copied": "已複製！",
+    "shareWithClaude": "分享給 Claude"
+  },
+  "search": {
+    "placeholder": "搜尋禮儀主題...",
+    "noResults": "找不到符合「{{query}}」的主題"
+  },
+  "guide": {
+    "goodToKnow": "實用小知識"
+  },
+  "update": {
+    "newContent": "有新內容可用",
+    "refresh": "重新整理"
+  },
+  "language": {
+    "label": "語言"
+  }
+}

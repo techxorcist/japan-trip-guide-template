@@ -1,0 +1,22 @@
+name: Process Thread Inbox
+on:
+  push:
+    paths:
+      - 'threads/inbox/*.json'
+permissions:
+  contents: write
+jobs:
+  process:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node scripts/process-inbox.js
+      - run: |
+          git config user.name "Thread Bot"
+          git config user.email "threads@noreply.github.com"
+          git add src/data/threads.json threads/inbox/
+          git diff --cached --quiet || git commit -m "thread: process inbox entries"
+          git push

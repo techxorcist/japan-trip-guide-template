@@ -1,0 +1,57 @@
+[
+  {
+    "id": "intl-drivers-license",
+    "text": "International driving permit (only if renting a car)",
+    "category": "Documents"
+  },
+  {
+    "id": "japan-entry-form",
+    "text": "Fill out Japan entry form",
+    "category": "Documents"
+  },
+  {
+    "id": "passport",
+    "text": "Passport (valid 6+ months)",
+    "category": "Documents"
+  },
+  {
+    "id": "esim",
+    "text": "eSIM or portable WiFi ordered",
+    "category": "Tech"
+  },
+  {
+    "id": "translation-app",
+    "text": "Translation app downloaded for offline use",
+    "category": "Tech"
+  },
+  {
+    "id": "offline-maps",
+    "text": "Offline Google Maps downloaded for each region",
+    "category": "Tech"
+  },
+  {
+    "id": "cash-yen",
+    "text": "¥10,000-20,000 cash for arrival",
+    "category": "Money"
+  },
+  {
+    "id": "slip-on-shoes",
+    "text": "Slip-on shoes for temple/shrine visits",
+    "category": "Packing"
+  },
+  {
+    "id": "notify-bank",
+    "text": "Notify bank of travel dates",
+    "category": "Money"
+  },
+  {
+    "id": "small-towel",
+    "text": "Small towel for onsen visits",
+    "category": "Packing"
+  },
+  {
+    "id": "rain-gear",
+    "text": "Rain jacket / compact umbrella",
+    "category": "Packing"
+  }
+]

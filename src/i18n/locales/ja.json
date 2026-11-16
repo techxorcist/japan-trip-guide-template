@@ -1,0 +1,76 @@
+{
+  "app": {
+    "title": "旅のガイド"
+  },
+  "nav": {
+    "today": "今日",
+    "calendar": "カレンダー",
+    "reference": "参考",
+    "checklist": "チェックリスト"
+  },
+  "header": {
+    "day": "{{dayNum}}日目",
+    "switchToLight": "ライトモードに切替",
+    "switchToDark": "ダークモードに切替"
+  },
+  "dayView": {
+    "noData": "この日の旅程データはありません。",
+    "previousDay": "前の日",
+    "nextDay": "次の日",
+    "discussion": "ディスカッション",
+    "generalThread": "一般スレッド"
+  },
+  "reference": {
+    "etiquette": "マナー",
+    "phrases": "フレーズ"
+  },
+  "checklistView": {
+    "title": "出発前チェックリスト",
+    "complete": "{{done}}/{{total}} 完了"
+  },
+  "briefing": {
+    "behavioral": "行動マナー",
+    "practical": "実用情報",
+    "regional": "地域情報",
+    "culturalBriefing": "文化ブリーフィング",
+    "localsKnow": "地元の知恵"
+  },
+  "activities": {
+    "title": "アクティビティ",
+    "map": "地図"
+  },
+  "accommodation": {
+    "confirmation": "予約番号 {{number}}",
+    "checkIn": "チェックイン: {{time}}"
+  },
+  "notes": {
+    "addNote": "この日のメモを追加",
+    "title": "メモ",
+    "placeholder": "メモを書く...",
+    "cancel": "キャンセル",
+    "save": "保存"
+  },
+  "threads": {
+    "entry": "{{count}} 件のスレッド",
+    "entries": "{{count}} 件のスレッド"
+  },
+  "share": {
+    "shareTitle": "ブリーフィングスレッドの内容",
+    "copied": "コピーしました！",
+    "shareWithClaude": "Claudeと共有"
+  },
+  "search": {
+    "placeholder": "マナーのトピックを検索...",
+    "noResults": "「{{query}}」に一致するトピックはありません"
+  },
+  "guide": {
+    "goodToKnow": "豆知識"
+  },
+  "update": {
+    "newContent": "新しいコンテンツがあります",
+    "refresh": "更新"
+  },
+  "language": {
+    "label": "言語"
+  }
+}

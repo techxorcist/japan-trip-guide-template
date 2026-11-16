@@ -1,0 +1,37 @@
+{
+  "2027-04-05": {
+    "id": "sample-airport-arrival",
+    "title": "Airport Arrival",
+    "subtitle": "First steps after landing",
+    "timeBudget": "~30 minutes",
+    "steps": [
+      {
+        "id": "get-cash",
+        "title": "Get cash from an ATM",
+        "detail": "Do this before leaving the arrivals hall.",
+        "items": [
+          "Convenience-store and post office ATMs are the most reliable for foreign cards"
+        ]
+      },
+      {
+        "id": "ic-card",
+        "title": "Set up an IC transit card",
+        "items": [
+          "Add one to your phone wallet, or buy a physical card at a ticket machine",
+          "It also works at convenience stores and vending machines"
+        ]
+      },
+      {
+        "id": "board-train",
+        "title": "Take the train into the city",
+        "items": [
+          "Follow the signs for trains, tap in with your IC card"
+        ]
+      }
+    ],
+    "notes": [
+      "This is a sample guide. The import workflow writes one for your actual arrival airport"
+    ],
+    "backup": "If a machine confuses you, station staff near the ticket gates will help; show them your hotel address."
+  }
+}
