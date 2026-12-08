@@ -21,6 +21,8 @@ A stock Vercel site is public: anyone with the address can open it. This app hol
 
 The data files in `src/data/` are in the repository in plain text. Keeping the repository private means only you, and the Vercel app you authorised, can read them. It does nothing for the published site.
 
+This lock depends on how you made your copy. The template is public, so a copy made with **Use this template** and set to **Private** is safe. A **fork** is not: GitHub keeps forks of public repositories public and does not let you change that. If you forked, create a private copy from the template and move your work there before importing anything.
+
 ### Lock 2: the password gate protects the site
 
 `middleware.js` at the top of the project is a small piece of code that Vercel runs in front of every request, before any file is served. It asks the browser for a username and password (HTTP Basic Auth, the browser's built-in sign-in box) and compares them with two environment variables:

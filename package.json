@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Mobile cultural guide and itinerary companion for a trip, built from a Wanderlog export",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "packageManager": "pnpm@10.28.2",
   "scripts": {
     "dev": "vite",

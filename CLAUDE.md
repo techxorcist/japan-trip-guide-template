@@ -86,12 +86,28 @@ Everything about the trip lives in `src/data/`. No trip facts belong in componen
 
 ---
 
+## Privacy Check (run before any workflow that writes trip data)
+
+The template this project comes from is public. A copy made with **Use this template → Private** is safe; a fork is not, because a fork of a public repository is always public. Real trip data must never reach a public repository.
+
+Before Workflow 1, 2, A, or B writes or pushes anything, run:
+
+```bash
+gh repo view --json nameWithOwner,visibility,isFork
+```
+
+- **`visibility` is `PUBLIC`**: stop. Tell the user that importing would publish their confirmation numbers and lodging. They should create a private copy from the template (README, "Get your own copy") and work there. Making the fork private is not an option; GitHub does not allow it.
+- **`nameWithOwner` is `techxorcist/japan-trip-guide-template`**: stop. This is the template itself and must keep its sample data, whatever its visibility.
+- **The command fails because there is no GitHub remote yet**: local edits are fine, but say that the repository must be private before the first push, and check again before pushing.
+- **`PRIVATE` or `INTERNAL`**: continue.
+
 ## Workflow 1 — First Import (Wanderlog → app)
 
 Use this when `_wanderlog-meta.json` has `"version": 0`, or when the user asks to set up their trip.
 
 Wanderlog PDFs go in `data/` at the repo root. `*.pdf` is git-ignored, so they never get committed.
 
+0. **Run the [Privacy Check](#privacy-check-run-before-any-workflow-that-writes-trip-data).** Do not read the PDF until it passes.
 1. **Read the PDF(s)** with the Read tool. Extract dates, flights, lodging, daily activities, times, reservations, and car rentals. If something is ambiguous (a day with no lodging, an activity with no date), collect it as a question for the user. Do not guess.
 2. **Present a summary before writing anything**: trip dates, the region for each day, lodging per night, and the open questions. Wait for the user's go-ahead.
 3. **Write the logistics files**: `trip.json`, `itinerary.json`, `accommodations.json`, `flights.json`, `rental-cars.json`. This replaces all sample data.
@@ -112,6 +128,7 @@ Wanderlog PDFs go in `data/` at the repo root. `*.pdf` is git-ignored, so they n
 
 Use this when the user provides a newer Wanderlog export.
 
+0. Run the [Privacy Check](#privacy-check-run-before-any-workflow-that-writes-trip-data).
 1. Read the PDF(s) and **diff against the current data files**.
 2. **Present a summary** of additions, changes, and removals before modifying files.
 3. Apply the changes:
@@ -132,7 +149,7 @@ Use this when the user asks how to deploy, put the app on their phone, set the p
 
 1. **Read `docs/deploying.md`, `middleware.js`, and `vercel.json`** so the steps match what the project actually does.
 2. **Look up Vercel's current documentation before giving any dashboard steps.** Menu names and defaults change; do not rely on memory. The relevant pages are under `https://vercel.com/docs`: `git` and `git/vercel-for-github` (connecting a repository), `environment-variables/managing-environment-variables`, `deployment-protection`, and `routing-middleware`.
-3. **Find out where the user is**: is the repository pushed and private (`gh repo view --json visibility`), is it connected to a Vercel project, are the variables set, has a deployment happened since they were set? Ask what you cannot check.
+3. **Find out where the user is**: is the repository pushed and private (the [Privacy Check](#privacy-check-run-before-any-workflow-that-writes-trip-data)), is it connected to a Vercel project, are the variables set, has a deployment happened since they were set? Ask what you cannot check.
 4. **Give numbered steps for the remaining work only**, in the user's terms. Cover: connecting the repository (the Vercel GitHub App must be granted access to it), confirming the build settings Vercel detects (`pnpm build`, output `dist`), adding `BASIC_AUTH_USER` and `BASIC_AUTH_PASSWORD` for the environments they want reachable, redeploying so the variables take effect, and adding the site to the home screen.
 5. **The user enters the password in Vercel themselves.** Never ask them to paste it into the conversation, and never write it to a file, a commit, or a command.
 6. **Confirm the gate works**: the site must show a sign-in prompt in a private browser window and must reject a wrong password. If the repository is public, say so and stop until it is private.
@@ -160,6 +177,7 @@ Valid sections: `behavioral`, `practical`, `regional`, `insight`, `general`
 
 Use this when the user pastes a thread artifact, typically prefixed with "Add this thread artifact to the guide app:".
 
+0. Run the [Privacy Check](#privacy-check-run-before-any-workflow-that-writes-trip-data)
 1. Read `src/data/threads.json`
 2. Parse the artifact — extract `date`, `section`, and `entries`
 3. Convert any Markdown tables in entry content to stacked list format (see below)
@@ -172,6 +190,7 @@ Use this when the user pastes a thread artifact, typically prefixed with "Add th
 
 ### Workflow B — Inbox Artifact (Claude mobile → GitHub)
 
+0. Run the [Privacy Check](#privacy-check-run-before-any-workflow-that-writes-trip-data)
 1. Create `threads/inbox/{date}-{section}.json`:
 ```json
 {
@@ -197,6 +216,7 @@ Use this when the user pastes a thread artifact, typically prefixed with "Add th
 - **NEVER** rewrite `cultural-briefings.json` outside the import workflows unless the user asks; follow-up material belongs in threads
 - **NEVER** remove hand-added content during a re-import without confirmation
 - **NEVER** commit Wanderlog PDFs, `.env` files, or the Basic Auth password
+- **NEVER** write or push trip data to a public repository, a fork, or the template repository itself; run the Privacy Check first
 - The data files contain confirmation numbers. Keep the repository private and the deployment behind Basic Auth (see README)
 - Thread content supports Markdown (bold, lists, blockquotes). **NEVER** use Markdown tables in thread content — they collapse into unreadable text on mobile
 

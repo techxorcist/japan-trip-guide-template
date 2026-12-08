@@ -10,6 +10,16 @@ It ships with a fictional 3-day Tokyo trip so you can see how it looks before lo
 - [Claude Code](https://claude.com/claude-code), which does the import
 - A PDF export of your Wanderlog trip
 
+## Get your own copy
+
+Your copy will hold confirmation numbers and where you sleep each night, so it **must be a private repository**.
+
+1. Click **Use this template → Create a new repository** at the top of this page.
+2. Under visibility, choose **Private**.
+3. Clone your new repository and work there.
+
+**Do not fork this repository.** A fork of a public repository is always public and cannot be made private. Anything you import into it would be readable by anyone.
+
 ## Try it
 
 ```bash
