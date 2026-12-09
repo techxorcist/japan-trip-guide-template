@@ -35,3 +35,8 @@ jobs:
           "
       - run: node scripts/validate-data.js
       - run: node --test
+      # Dependency PRs only prove themselves if the app still builds.
+      - uses: pnpm/action-setup@v4 # version comes from "packageManager" in package.json
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm audit --audit-level=high
