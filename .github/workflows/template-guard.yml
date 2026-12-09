@@ -1,0 +1,37 @@
+name: Template Guard
+# Runs only in the public template repository. Copies made with "Use this template"
+# inherit this file, but the repository check below skips it there.
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  sample-data-only:
+    if: github.repository == 'techxorcist/japan-trip-guide-template'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Template must hold only sample data
+        run: |
+          node --input-type=module -e "
+            import { readFileSync } from 'node:fs';
+            const meta = JSON.parse(readFileSync('src/data/_wanderlog-meta.json', 'utf-8'));
+            if (meta.version !== 0) {
+              console.error('::error file=src/data/_wanderlog-meta.json::This is the public template. A Wanderlog import (version ' + meta.version + ') must not be committed here.');
+              process.exit(1);
+            }
+            const stray = ['flights.json', 'rental-cars.json']
+              .filter(f => JSON.parse(readFileSync('src/data/' + f, 'utf-8')).length > 0);
+            if (stray.length) {
+              console.error('::error::Sample data has no flights or rental cars, but these files have entries: ' + stray.join(', '));
+              process.exit(1);
+            }
+            console.log('Template holds sample data only.');
+          "
+      - run: node scripts/validate-data.js
+      - run: node --test
